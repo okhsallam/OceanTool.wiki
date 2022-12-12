@@ -24,7 +24,7 @@
 * [Boundary Element Method (BEM)]()
 * [Numerical methods]()
 
-# User manual
+# User manual and tutorials 
 * [Ocean wave generation]()
 * [Ocean wave analysis]()
 * [Floating structure dynamics]()
