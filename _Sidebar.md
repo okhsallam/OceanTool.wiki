@@ -1,1 +1,0 @@
-Thanks my friend for this help
