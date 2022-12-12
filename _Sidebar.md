@@ -20,6 +20,9 @@
 * [Wavelet Directional Method (WDM)]()
 
 ## Floating 6-DOF rigid body dynamics
+* [Floating structure equation of motion]()
+* [Boundary Element Method (BEM)]()
+* [Numerical methods]()
 
 # User manual
 * [Ocean wave generation]()
