@@ -5,3 +5,15 @@
 * [Acknowledgment](https://github.com/okhsallam/OceanTool/wiki/Acknowledgment)
 * [License](https://github.com/okhsallam/OceanTool/wiki/License)
 * [Citation](https://github.com/okhsallam/OceanTool/wiki/Citation)
+
+**Theory manual**
+## Ocean waves
+* [Linear wave theory]()
+* [Omnidirectional wave spectra]()
+* [Bidirectional wave spectra]()
+* [Realistic wave generation using FFT]()
+
+
+**User manual**
+* [Wave generation]()
+* [Wave analysis]()
