@@ -1,4 +1,4 @@
 Welcome to the OceanTool wiki!
 
 
-\rho
+$\rho  + \phi \frac{1}{\omega}$
