@@ -13,7 +13,15 @@
 * [Bidirectional wave spectra]()
 * [Realistic wave generation using FFT]()
 
+## Ocean waves measurement and analysis
+* [Ocean waves measurement techniques]()
+* [1D single point analysis]()
+* [2D surface analysis]()
+* [Wavelet Directional Method (WDM)]()
+
+## Floating 6-DOF rigid body dynamics
 
 # User manual
-* [Wave generation]()
-* [Wave analysis]()
+* [Ocean wave generation]()
+* [Ocean wave analysis]()
+* [Floating structure dynamics]()
