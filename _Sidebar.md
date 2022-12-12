@@ -18,6 +18,7 @@
 * [1D single point analysis]()
 * [2D surface analysis]()
 * [Wavelet Directional Method (WDM)]()
+* [GPS ocean buoys]()
 
 ## Floating 6-DOF rigid body dynamics
 * [Floating structure equation of motion]()
