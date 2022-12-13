@@ -21,11 +21,11 @@
 * [GPS based ocean buoys](https://github.com/okhsallam/OceanTool/wiki/GPS-based-ocean-buoys)
 
 ## Floating 6-DOF rigid body dynamics
-* [Floating structure equation of motion]()
-* [Boundary Element Method (BEM)]()
-* [Numerical methods]()
+* [Floating structure equation of motion](https://github.com/okhsallam/OceanTool/wiki/Floating-structure-equation-of-motion)
+* [Boundary Element Method (BEM)](https://github.com/okhsallam/OceanTool/wiki/Boundary-Element-Method)
+* [Numerical methods](https://github.com/okhsallam/OceanTool/wiki/Numerical-methods)
 
 # User manual and tutorials 
-* [Ocean wave generation]()
-* [Ocean wave analysis]()
-* [Floating structure dynamics]()
+* [Ocean wave generation](https://github.com/okhsallam/OceanTool/wiki/Ocean-wave-generation)
+* [Ocean wave analysis](https://github.com/okhsallam/OceanTool/wiki/Ocean-wave-analysis)
+* [Floating structure dynamics](https://github.com/okhsallam/OceanTool/wiki/Floating-structure-dynamics)
