@@ -8,17 +8,17 @@
 
 #  Theory manual
 ## Ocean waves
-* [Linear wave theory]()
-* [Omnidirectional wave spectra]()
-* [Bidirectional wave spectra]()
-* [Realistic wave generation using FFT]()
+* [Linear wave theory](https://github.com/okhsallam/OceanTool/wiki/Linear-wave-theory)
+* [Omnidirectional wave spectra](https://github.com/okhsallam/OceanTool/wiki/Omnidirectional-wave-spectra)
+* [Bidirectional wave spectra](https://github.com/okhsallam/OceanTool/wiki/Bidirectional-wave-spectra)
+* [Realistic wave generation and FFT](https://github.com/okhsallam/OceanTool/wiki/Realistic-wave-generation-and-FFT)
 
 ## Ocean waves measurement and analysis
-* [Ocean waves measurement techniques]()
-* [1D single point analysis]()
-* [2D surface analysis]()
-* [Wavelet Directional Method (WDM)]()
-* [GPS ocean buoys]()
+* [Ocean waves measurement](https://github.com/okhsallam/OceanTool/wiki/Ocean-waves-measurement)
+* [1D single point analysis](https://github.com/okhsallam/OceanTool/wiki/1D-single-point-analysis)
+* [2D surface analysis](https://github.com/okhsallam/OceanTool/wiki/2D-surface-analysis)
+* [Wavelet Directional Method (WDM)](https://github.com/okhsallam/OceanTool/wiki/Wavelet-Directional-Method)
+* [GPS based ocean buoys](https://github.com/okhsallam/OceanTool/wiki/GPS-based-ocean-buoys)
 
 ## Floating 6-DOF rigid body dynamics
 * [Floating structure equation of motion]()
