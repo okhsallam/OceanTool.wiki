@@ -1,0 +1,1 @@
+Speak about the linear wave theory 
